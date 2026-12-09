@@ -1,0 +1,14 @@
+# Output di compilazione
+bin/
+*.class
+
+# Librerie locali
+lib/
+
+# Impostazioni dell'editor
+.vscode/
+.idea/
+
+# QR code generati durante l'esecuzione
+src/*.png
+src/GeneratedQrCode/
